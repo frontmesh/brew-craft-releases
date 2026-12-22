@@ -2,6 +2,10 @@
 
 Brew Craft Coffee Journal is an espresso shot tracker and coffee journal.
 
+## Install on iPhone or iPad
+
+[![Download on the App Store](https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us)](https://apps.apple.com/us/app/brew-craft-coffee-journal/id6769098706)
+
 ## Install on Android
 
 1. On your Android phone, tap [Download Android APK](https://github.com/frontmesh/brew-craft-releases/releases/latest/download/brew-craft.apk).
